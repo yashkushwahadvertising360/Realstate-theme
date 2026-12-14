@@ -1,0 +1,6 @@
+{
+  "name": "Keystone Studio",
+  "description": "Real estate social media post designer with random template shuffling, drag-and-drop editor, auto-resizing for Instagram and Facebook, and custom asset uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
